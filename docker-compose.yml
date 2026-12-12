@@ -16,7 +16,7 @@ services:
     image: wordpress:latest
     restart: unless-stopped
     ports: 
-      - "8090:80"
+      - "8092:80"
     environment:
       WORDPRESS_DB_HOST: db
       WORDPRESS_DB_NAME: ${DB_NAME}
